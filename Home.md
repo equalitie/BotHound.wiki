@@ -13,3 +13,9 @@ Welcome to the vengeance wiki!
 4. If the quality of clustering is high enough and we got a big enough cluster, then mark it as an attack.
 5. Add the attack center to the attack table.
 6. Add the encrypte IPs to the malcious ip list associated with the attack.
+### First stage result
+- Traffic series all stored in the mysql db.
+- Anomaly detector: talk with ZMQ with the attack classifier.
+- Attack classifier clusters IPs.
+- Attack Classifier classifies attck using Euclidian distance and store the encrypted IP list, their behavoir and the attack center in the DB.
+
