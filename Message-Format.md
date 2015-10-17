@@ -7,17 +7,17 @@ The decrypted message has the following format
 * Anonmaly start message:
 
 {
-"message type": "anomaly started"
-"dnet": STRING
-"anomaly rate" : "FLOAT"
+"message type": "anomaly started",
+"dnet": STRING,
+"anomaly rate" : FLOAT,
 "time stamp" : "YYYY-MM-DD HH:MM:SS"
 }
 
 * Anomaly finished message
 {
-"message type": "anomaly stopped"
-"dnet": STRING
-"anomaly rate" : "FLOAT"
+"message type": "anomaly stopped",
+"dnet": STRING,
+"anomaly rate" : FLOAT,
 "time stamp" : "YYYY-MM-DD HH:MM:SS"
 }
 
