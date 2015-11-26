@@ -9,14 +9,17 @@ The decrypted message has the following format
 {
 "message type": "anomaly started",
 "dnet": STRING,
+"channel": STRING,
 "anomaly rate" : FLOAT,
 "time stamp" : "YYYY-MM-DD HH:MM:SS"
 }
 
 * Anomaly finished message
+
 {
 "message type": "anomaly stopped",
 "dnet": STRING,
+"channel": STRING,
 "anomaly rate" : FLOAT,
 "time stamp" : "YYYY-MM-DD HH:MM:SS"
 }
